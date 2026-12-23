@@ -93,7 +93,7 @@ Coffee-Shop-Sales-Analysis/
 │
 ├── Coffee_Shop_Sales.xlsx
 ├── README.md
-│──  Coffee_Shop_Dashboard.png
+└── Coffee_Shop_Dashboard.png
 ```
 
 ## 🏁 Conclusion
@@ -116,7 +116,6 @@ Through this project, I gained practical experience in:
 **Mohsin Zaki**
 
 Aspiring Data Analyst | Excel | SQL | Python | Power BI
-
 
 
 \<p align="center">
