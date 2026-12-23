@@ -1,10 +1,10 @@
 # ☕ Coffee Shop Sales Analysis | Excel Dashboard
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Project-Data%20Analytics-6F4E37?style=for-the-badge](https://img.shields.io/badge/Project-Data%20Analytics-6F4E37?style=for-the-badge)">
-&#x20; \<img src="[https://img.shields.io/badge/Tool-Microsoft%20Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white](https://img.shields.io/badge/Tool-Microsoft%20Excel-217346?style=for-the-badge\&logo=microsoftexcel\&logoColor=white)">
-&#x20; \<img src="[https://img.shields.io/badge/Records-149K%2B-8B4513?style=for-the-badge](https://img.shields.io/badge/Records-149K%2B-8B4513?style=for-the-badge)">
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Project-Data%20Analytics-6F4E37?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Tool-Microsoft%20Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white">
+  <img src="https://img.shields.io/badge/Records-149K%2B-8B4513?style=for-the-badge">
+</p>
 
 ---
 
